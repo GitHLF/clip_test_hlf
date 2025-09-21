@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # custom config
-DATA=/path/to/datasets
+DATA=/Users/hlf/PycharmProjects/CoOp/datasets
 TRAINER=CoOp
 
 DATASET=$1
